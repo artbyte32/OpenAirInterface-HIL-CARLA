@@ -18,7 +18,9 @@ A demo can be found [here](https://www.youtube.com/watch?v=yRyNShY_WN0).
 
 ![E2E Jitter (32)](pics/e2e_jitter_32.png)
 ![E2E Jitter (320)](pics/e2e_jitter_320.png)
+
 3200*
+
 ![E2E Jitter (3200)](pics/e2e_jitter_3200.png)
 
 ## Uplink Latency
